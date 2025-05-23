@@ -67,6 +67,8 @@ meta_omics_iii/
     |---annotation/
 ```
 
+# Report
+
 Paper #3 - Genome Analysis - 2023
 
 Note: Throughout all steps, sequences from D1 and D3 were analysed seperately, in parallel.
