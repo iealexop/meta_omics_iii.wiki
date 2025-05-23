@@ -91,6 +91,7 @@ Contigs with lengths less than 200 bases were discarded.
 ### Binning
 MetaBAT was used to group contigs that likely belong to the same taxon, forming bins.
 SRR4342129 (D1) produced 27 bins, while SRR4342133 produced 33 bins.
+We expect fragmentation due to the nature of the data (environmental sampling, so both degradation of nucleic acids and a lot of diversity make this step difficult. This is reflected in the quality assessment below.
 
 ### Bin quality assessment
 CheckM was used to assess the quality of the bins, determining the existance of contaminated or incomplete bins, among others.
