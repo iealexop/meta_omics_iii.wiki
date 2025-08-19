@@ -566,6 +566,42 @@ fi
 phylophlan -i input/metagenome/$assembly1_basename -d phylophlan --diversity high -f $configs/supermatrix_aa.cfg -o $outdir/$assembly1_basename
 phylophlan -i input/metagenome/$assembly2_basename -d phylophlan --diversity high -f $configs/supermatrix_aa.cfg -o $outdir/$assembly2_basename
 
+# GTDB-Tk
+
+#!/bin/bash -l
+#SBATCH -A uppmax2025-3-3
+#SBATCH -M snowy
+#SBATCH -p core
+#SBATCH -n 15
+#SBATCH -t 10:00:00
+#SBATCH -J gtdbtk
+#SBATCH --mem=64GB
+#SBATCH --mail-type=ALL
+#SBATCH --mail-user ioannis.alexopoulos.6549@student.uu.se
+
+cat $0
+echo USER = $USER
+echo QOS = $SLURM_JOB_QOS
+echo JOB = $SLURM_JOBID
+
+source ~/.bashrc
+
+# Loading modules
+module load bioinfo-tools
+module load GTDB-Tk/2.4.0
+
+# Create variables
+outdir_1="/domus/h1/iealexop/meta_omics_iii/analyses/005_phylogeny/gtdbtk/SRR4342129"
+outdir_2="/domus/h1/iealexop/meta_omics_iii/analyses/005_phylogeny/gtdbtk/SRR4342133"
+bins_dir_1="/home/iealexop/meta_omics_iii/data/bins/SRR4342129_assemble"
+bins_dir_2="/home/iealexop/meta_omics_iii/data/bins/SRR4342133_assemble"
+
+cd /domus/h1/iealexop/meta_omics_iii/analyses/005_phylogeny/gtdbtk
+
+gtdbtk classify_wf --genome_dir $bins_dir_1 --out_dir $outdir_1 --cpus $SLURM_NTASKS --extension fa --skip_ani_screen
+
+gtdbtk classify_wf --genome_dir $bins_dir_2 --out_dir $outdir_2 --cpus $SLURM_NTASKS --extension fa --skip_ani_screen
+
 # bwa & samtools
 
 #!/bin/bash -l
