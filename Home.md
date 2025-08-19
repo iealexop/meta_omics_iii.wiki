@@ -10,7 +10,7 @@ This study aims to understand the metabolic contributions from uncultivated grou
 1. Quality control: Trimmed DNA sequences and Untrimmed RNA sequences.
 2. Trimming of RNA sequences.
 3. Quality control: Trimmed RNA sequences.
-4. Assembly: Trimmed metagenomic (DNA) data into contigs.
+4. Assembly: Trimmed metagenomic (DNA) data into contigs and Quality Assessment.
 5. Binning: Group contigs that likely originate from the same taxa.
 6. Completeness & quality assessment of the bins.
 7. Annotation of the assemblies, identifying functionality of genome loci.
@@ -23,6 +23,7 @@ This study aims to understand the metabolic contributions from uncultivated grou
 - FastQC
 - Trimmomatic
 - Megahit
+- QUAST
 - Metabat
 - CheckM
 - Prokka
@@ -37,6 +38,7 @@ This study aims to understand the metabolic contributions from uncultivated grou
 - FastQC - 15 min
 - Trimmomatic - Varies
 - Megahit - 8 hrs
+- QUAST - 30 min
 - Metabat - 30 min 
 - CheckM - 2 hrs
 - Prokka - 1 hr
