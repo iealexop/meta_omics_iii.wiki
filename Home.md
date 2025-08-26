@@ -187,7 +187,7 @@ contigs with different origin and therefore have no real biological relevance.
 - Represented taxa include both bacteria and archaea.
 
 For D3:
-- Not, Gammaproteobacteria-labelled bins are very present here, compared to D1.
+- Notably, Gammaproteobacteria-labelled bins are very present here, compared to D1.
 - Bins 3, 28, 22, 9, 4 are very high completeness and low contamination, high quality bacterial genomes.
 - Bins 17, 8, 16, 20 have extremely high contamination.
 - Bins 2, 7, 13, 14, 18, 19, 25, 31, 32 are <50% completeness.
