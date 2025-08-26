@@ -193,20 +193,6 @@ For D3:
 - Bins 2, 7, 13, 14, 18, 19, 25, 31, 32 are <50% completeness.
 - The rest vary in completeness and contamination levels but otherwise pass the QA.
 
-
-```
-For D1:
-- Bins 8, 15, 20 were of high quality
-- Bins 2, 11, 12 were complete but also contaminated
-- Bins 7, 13, 21 were marked as incomplete.
-- Bin 17 was problematic, with very high contamination value.
-For D3:
-- Bins 1, 3, 4, 23 were of high quality
-- Bins 10, 11, 15, 24 were complete but also contaminated
-- Bins 7, 13, 31 were marked as incomplete.
-- Bins 6, 8, 16, 17, 20, 26, 33 were problematic, with very high contamination value.
-```
-
 ### Annotation
 After determining bin quality, it is necessary to determine what kind of genes are present in the contigs,
 as this can provide information regarding the metabolic pathways present in each contig, identify possible
